@@ -4,7 +4,7 @@ public class TrapedRainWater {
     public static int trapedWater(int[] height) {
         int n = height.length;
         int left = 0;
-        int right = n - 1;
+          int right = n - 1;
         int leftmax = 0;
         int rightmax = 0;
         int trapedwater = 0;
