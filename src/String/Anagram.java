@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 public class Anagram {
 
+    // brute force
     public static boolean isAnagram(String str1,String str2) {
         int n = str1.length();
         int m = str2.length();
