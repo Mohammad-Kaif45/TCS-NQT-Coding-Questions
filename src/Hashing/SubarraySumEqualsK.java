@@ -32,7 +32,7 @@ public class SubarraySumEqualsK {
         return count;
     }
     public static void main(String[] args) {
-        int[] nums = {1,1,1};
+        int[] nums = {1,1,1}; // nums arrayu
         int k = 2;
         int ans = solve(nums,k);
         System.out.println("Total no. of sub arrays whose sum is equal to K is : " + ans);
