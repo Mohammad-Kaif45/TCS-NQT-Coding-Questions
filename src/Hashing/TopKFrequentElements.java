@@ -8,7 +8,7 @@ public class TopKFrequentElements {
     public static int[] topKFrequent(int[] nums,int k) {
         HashMap<Integer,Integer> map = new HashMap<>();
         // array to map insertion
-        for(int num : nums) {
+        for(int num : nums) { //
             map.put(num,map.getOrDefault(num,0) + 1);
         }
 
