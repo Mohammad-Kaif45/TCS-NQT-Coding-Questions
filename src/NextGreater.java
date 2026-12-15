@@ -31,7 +31,7 @@ public class NextGreater {
             result[i] = st.isEmpty() ? -1 : st.peek();
             st.push(nums[i]);
         }
-        return result;
+        return result; // result
     }
 
     public static void main(String[] args) {
