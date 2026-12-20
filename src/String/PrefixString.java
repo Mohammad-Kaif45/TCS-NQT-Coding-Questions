@@ -9,7 +9,7 @@ public class PrefixString {
             if(sb.toString().equals(s)) return true;
             if(sb.length()>s.length())return false;
         }
-        return false;
+        return false; // return true or false
     }
     public static void main(String[] args) {
         String s = "iloveleetcode";
