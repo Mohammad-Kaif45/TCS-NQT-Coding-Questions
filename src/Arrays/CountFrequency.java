@@ -5,6 +5,8 @@ import java.util.Map;
 
 public class CountFrequency {
 
+    // update
+
     // BRUTE FORCE APPROACH -> O(n^2) time complexity and space complexity is -> O(n)
     public static void countFrequency(int[] nums) {
         boolean[] visited = new boolean[nums.length];

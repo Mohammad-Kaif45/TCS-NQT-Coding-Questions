@@ -4,7 +4,7 @@ import java.util.Arrays;
 public class SortColors {
     public static void sortColors(int[] nums) {
         int low = 0;
-        int mid = 0;
+        int mid = 0;// mid
         int high = nums.length - 1;
         while (mid <= high) {
             if (nums[mid] == 0) {
